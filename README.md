@@ -416,11 +416,8 @@ The Lucene index includes the following searchable fields:
 
 
 
-## 🔗 Resources
+This repository aims to develop a search engine utilizing Reddit posts.
 
-- [PRAW Documentation](https://praw.readthedocs.io/)
-- [Apache Lucene Documentation](https://lucene.apache.org/)
-- [PyLucene Documentation](http://lucene.apache.org/pylucene/)
-- [Reddit API Documentation](https://www.reddit.com/dev/api/)
-
+## Current Status
+We have successfully integrated the Reddit PRAW API and Indexed Data using PyLucene.
 
