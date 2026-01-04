@@ -2,3 +2,21 @@
 .DS_Store
 /Part A.1 - Praw Crawler/.DS_Store
 Part A.1 - Praw Crawler/logs.txt
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
+venv/
+env/
+.env
